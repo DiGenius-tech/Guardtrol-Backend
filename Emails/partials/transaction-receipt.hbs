@@ -1,0 +1,86 @@
+<tbody>
+  <tr>
+    <td style="padding: 2em">
+      <div style="max-width: 30px; margin-bottom: 2rem">
+        <!-- <img src="./Images/bill.png" alt="Bill" style="width: 100%" /> -->
+        <img
+          src="https://guardtrolapi.alphatrol.com/Emails/Templates/Images/bill.png"
+          alt="Bill"
+          style="width: 100%"
+        />
+      </div>
+
+      <h1 style="font-weight: 600; font-size: 1rem; margin-bottom: 2rem">
+        Billing
+      </h1>
+
+      <p style="font-size: 0.9rem; margin-bottom: 2em">
+        Hey
+        {{name}},
+        <br />
+        <br />
+        You have successfully subscribed to Guardtrol.
+      </p>
+
+      <div style="margin-bottom: 1rem; text-align: center;">
+        <h2 style="font-size: 1rem; margin-bottom: 0.5rem;">Subscription Details</h2>
+      </div>
+
+      <table style="width: 100%; border-collapse: collapse;">
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Plan</th>
+          <td
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-transform:capitalize"
+          >{{plan}} plan</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Amount</th>
+          <td
+            style="border-bottom: 1px solid #ccc; padding: 8px;"
+          >{{amount}}</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Max Beats</th>
+          <td style="border-bottom: 1px solid #ccc; padding: 8px;">{{beats}}
+            Beat(s)</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Max Extra Guards</th>
+          <td style="border-bottom: 1px solid #ccc; padding: 8px;">{{guards}}
+            Guard(s)</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Payment Date</th>
+          <td style="border-bottom: 1px solid #ccc; padding: 8px;">{{date}}</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Start Date</th>
+          <td
+            style="border-bottom: 1px solid #ccc; padding: 8px;"
+          >{{startsAt}}</td>
+        </tr>
+        <tr>
+          <th
+            style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+          >Expiry Date</th>
+          <td
+            style="border-bottom: 1px solid #ccc; padding: 8px;"
+          >{{expiresat}}</td>
+        </tr>
+      </table>
+      <br />
+    </td>
+  </tr>
+</tbody>

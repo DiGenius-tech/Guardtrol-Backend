@@ -1,0 +1,48 @@
+<h1 style="font-weight: 600; font-size: 1rem; margin-bottom: 2rem">Subscription
+  Update</h1>
+<p style="font-size: 0.9rem; margin-bottom: 2em">Hey
+  {{name}},<br /><br />Your Subscription has been Updated Successfully.</p>
+<div style="margin-bottom: 1rem">
+  <h2 style="font-size: 1rem; margin-bottom: 0.5rem">New Details</h2>
+</div>
+<table style="width: 100%; border-collapse: collapse">
+  <tr>
+    <th
+      style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+    >Plan</th>
+    <td style="border-bottom: 1px solid #ccc; padding: 8px">{{plan}} plan</td>
+  </tr>
+  <tr>
+    <th
+      style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+    >Amount</th>
+    <td style="border-bottom: 1px solid #ccc; padding: 8px">{{amount}}</td>
+  </tr>
+  {{#if beats}}
+    <tr>
+      <th
+        style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+      >Max Beats</th>
+      <td style="border-bottom: 1px solid #ccc; padding: 8px">{{beats}}
+        Beats</td>
+    </tr>
+  {{/if}}
+  {{#if maxextraguards}}
+    <tr>
+      <th
+        style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+      >Max Extraguards</th>
+      <td style="border-bottom: 1px solid #ccc; padding: 8px">{{maxextraguards}}
+        Guards</td>
+    </tr>
+  {{/if}}
+  <tr>
+    <th
+      style="border-bottom: 1px solid #ccc; padding: 8px; text-align: left;"
+    >Date</th>
+    <td style="border-bottom: 1px solid #ccc; padding: 8px">{{date}}</td>
+  </tr>
+</table>
+<br />
+<p style="font-size: 0.9rem">Best Regards,<br /><br />Guardtrol Team<br /><small
+  >A subsidiary of Alphatrol</small></p>
